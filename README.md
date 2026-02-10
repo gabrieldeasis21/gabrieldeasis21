@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi everyone! I'm Gabriel, currently studying Computer Science in Cavite State University. <br>I also worked as a UI/UX designed and Email Marketing Specialist.<br>My hobbies are Designing, Singing, Programming, and Eating!
+Hi everyone! I'm Gabriel, currently studying Computer Science in Cavite State University. <br>I also worked as a UI/UX designer and Email Marketing Specialist.<br>My hobbies are Designing, Singing, Programming, and Eating!
 
 
 ## 🌐 Socials:
